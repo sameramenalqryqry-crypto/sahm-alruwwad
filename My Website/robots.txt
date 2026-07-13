@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /property-details.html
+
+Sitemap: https://www.sahm-alruwaad.sa/sitemap.xml
